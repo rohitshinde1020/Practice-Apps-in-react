@@ -1,0 +1,93 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+
+}
+html,
+body{
+  width: 100%;
+  height: 100%;
+  background-color: #222;
+}
+.parent{
+  width: 100%;
+  max-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card{
+  width: 275px;
+  height: 350px;
+  border: 2px ridge rgb(223, 215, 217);
+  border-radius: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: white;
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.top img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #444;
+  
+}
+.icon {
+  font-size: large;
+  display: inline-block; 
+  align-items: center;
+                
+}
+.middle{
+  display: flex;
+  flex-direction: column;
+  
+}
+.comp{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+.comp p{
+  font-size: 13px;
+  color: #555;
+}
+.post{
+  margin-block: 10px;
+  display: flex;
+  flex-direction: row;
+}
+.btn{
+  padding: 0px 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  
+}
+.btn p{
+  background-color: #9e9c9c;
+  padding: 3px 5px;
+  border-radius: 4px;
+  border: none;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.two button{
+  padding: 5px 8px;
+  background-color: black;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
